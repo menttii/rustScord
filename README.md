@@ -1,0 +1,2 @@
+# rustScord
+coded for fun
